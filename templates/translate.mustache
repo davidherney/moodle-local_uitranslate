@@ -1,0 +1,60 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template local_uitranslate/translate
+
+    Template for translating UI strings.
+
+    Example context (json):
+    {
+        "items": [
+            {
+                "textsource": "Hello",
+                "control": "title",
+                "texttarget": "Hola"
+            }
+        ]
+    }
+}}
+
+{{#haslimit}}
+<p>{{#str}}haslimit, local_uitranslate{{/str}}</p>
+{{/haslimit}}
+<div id="local_uitranslate-translate-container">
+    <div class="alert alert-dismissible alert-warning">
+        {{#str}}translate_warning, local_uitranslate{{/str}}
+    </div>
+    <div class="container-fluid">
+        <div class="heading row">
+            <div class="translate-source col1 col-md-5" data-lang="{{sourcelang}}"><h5>{{#str}}language_source, local_uitranslate{{/str}}</h5></div>
+            <div class="translate-target col2 col-md-5" data-lang="{{targetlang}}"><h5>{{#str}}language_target, local_uitranslate{{/str}}</h5></div>
+            <div class="translate-operations col3 col-md-2"></div>
+        </div>
+        {{#items}}
+            <div class="item row">
+                <div class="translate-source col1 col-md-5">{{valuesource}}</div>
+                <div class="translate-target col2 col-md-5">
+                    <textarea class="form-control" data-targetid="{{targetid}}">{{valuetarget}}</textarea>
+                </div>
+                <div class="translate-operations col3 col-md-2">
+                    <button class="btn btn-primary" data-action="save" data-hash="{{hash}}" disabled>{{#pix}}e/save{{/pix}}</button>
+                    <button class="btn btn-danger" data-action="delete" data-hash="{{hash}}">{{#pix}}i/delete{{/pix}}</button>
+                </div>
+            </div>
+        {{/items}}
+    </div>
+</div>

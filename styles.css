@@ -1,0 +1,26 @@
+#local_uitranslate-translate-container > .container-fluid {
+    max-width: 1024px;
+    margin: auto;
+}
+
+#local_uitranslate-translate-container .heading {
+    font-weight: bold;
+}
+
+#local_uitranslate-translate-container .heading > div,
+#local_uitranslate-translate-container .item > div {
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+}
+
+#local_uitranslate-translate-container .item textarea {
+    width: 90%;
+}
+
+#local_uitranslate-translate-container .item textarea.translated {
+    background-color: var(--teal);
+}
+
+#local_uitranslate-translate-container .item .icon {
+    margin: 0;
+}
