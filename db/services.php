@@ -29,18 +29,18 @@ defined('MOODLE_INTERNAL') || die();
 
 $functions = [
     'local_uitranslate_translate' => [
-        'classname'   => 'local_uitranslate\external\translate',
+        'classname' => 'local_uitranslate\external\translate',
         'description' => 'Translate a string',
-        'type'        => 'write',
-        'capabilities'=> 'local/uitranslate:translate',
-        'ajax'        => true,
+        'type' => 'write',
+        'capabilities' => 'local/uitranslate:translate',
+        'ajax' => true,
     ],
 
     'local_uitranslate_delete' => [
-        'classname'   => 'local_uitranslate\external\delete',
+        'classname' => 'local_uitranslate\external\delete',
         'description' => 'Delete a translation',
-        'type'        => 'write',
-        'capabilities'=> 'local/uitranslate:translate',
-        'ajax'        => true,
+        'type' => 'write',
+        'capabilities' => 'local/uitranslate:translate',
+        'ajax' => true,
     ],
 ];

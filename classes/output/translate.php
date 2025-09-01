@@ -48,6 +48,7 @@ class translate implements renderable, templatable {
     /**
      * Return the template context for the translation page.
      *
+     * @param renderer_base $output
      * @return array
      */
     public function export_for_template(renderer_base $output): array {

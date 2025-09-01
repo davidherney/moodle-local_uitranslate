@@ -33,7 +33,7 @@ class renderer extends plugin_renderer_base {
      * @param translate $translate The translate renderable
      * @return string HTML string
      */
-    public function render_contents(translate $translate) : string {
+    public function render_contents(translate $translate): string {
         return $this->render_from_template('local_uitranslate/translate', $translate->export_for_template($this));
     }
 

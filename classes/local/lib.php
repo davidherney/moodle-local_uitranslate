@@ -48,6 +48,7 @@ class lib {
      * @param string $plugin The plugin name, e.g. 'core', 'format_onetopic'.
      * @param string $string Original string to translate.
      * @param string|null $control The control element associated with the string.
+     * @param int|null $itemid The item ID associated with the string.
      * @param string|null $lang If not provided, the current language will be used.
      * @return void
      */
@@ -107,7 +108,7 @@ class lib {
      * Save a new UI string for multiple plugins.
      *
      * @param string $plugin The plugin name, e.g. 'core', 'format_onetopic'.
-     * @param array<string, string> $strings Strings to translate with control as keys.
+     * @param array $strings Strings to translate with control as keys.
      * @param int|null $itemid The item ID associated with the string.
      * @param string|null $lang If not provided, the current language will be used.
      * @return void

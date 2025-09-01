@@ -36,7 +36,8 @@ class filters extends moodleform {
 
         $mform = $this->_form;
 
-        $plugins = ['' => get_string('select_plugin', 'local_uitranslate')] + \local_uitranslate\local\controller::get_used_plugins();
+        $usedplugins = \local_uitranslate\local\controller::get_used_plugins();
+        $plugins = ['' => get_string('select_plugin', 'local_uitranslate')] + $usedplugins;
         $mform->addElement('select', 'plugin', get_string('plugin'), $plugins);
 
         $langs = get_string_manager()->get_list_of_translations();
