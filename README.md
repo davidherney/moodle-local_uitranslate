@@ -113,6 +113,7 @@ $shorttitle = uitrans::get($contentdata->shorttitle);
 - Paginate the translation page.
 - Create a CLI to bulk load strings for components that are already active.
 - Allow exporting/importing translations.
+- Connect with Google Translator or other platforms for automatic translation.
 
 
 ## IN VERSION

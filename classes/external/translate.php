@@ -38,7 +38,7 @@ class translate extends \core_external\external_api {
         return new external_function_parameters([
             'hash' => new external_value(PARAM_TEXT, 'The string hash'),
             'value' => new external_value(PARAM_TEXT, 'The string translation'),
-            'lang' => new external_value(PARAM_TEXT, 'The target language', VALUE_OPTIONAL),
+            'lang' => new external_value(PARAM_TEXT, 'The target language', VALUE_DEFAULT, ''),
         ]);
     }
 
